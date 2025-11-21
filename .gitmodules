@@ -1,0 +1,6 @@
+[submodule "server-app"]
+	path = server-app
+	url = ./server-app
+[submodule "client-app"]
+	path = client-app
+	url = ./server-app
